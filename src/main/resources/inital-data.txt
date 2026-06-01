@@ -1,0 +1,2 @@
+trainee,100,John,Smith
+trainer,200,David,Brown,FITNESS
